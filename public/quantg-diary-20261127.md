@@ -6,8 +6,8 @@ tags:
   - LLM
   - 開発日記
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-11-29T11:47:28+09:00'
+id: 8135a5cc3b4cc8e6ed89
 organization_url_name: null
 slide: false
 ignorePublish: false
