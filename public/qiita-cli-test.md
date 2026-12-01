@@ -5,7 +5,7 @@ tags:
   - QiitaCLI
   - GitHubActions
 private: true
-updated_at: '2026-11-29T12:13:45+09:00'
+updated_at: '2026-12-01T10:53:56+09:00'
 id: ef92e9f4b46da611ea8a
 organization_url_name: null
 slide: false
