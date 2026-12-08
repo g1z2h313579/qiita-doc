@@ -5,7 +5,7 @@ tags:
   - GitHubActions
   - 自動化
 private: true
-updated_at: '2026-12-07T17:22:03+09:00'
+updated_at: '2026-12-08T13:26:46+09:00'
 id: e96192087dca58b5a240
 organization_url_name: null
 slide: false
